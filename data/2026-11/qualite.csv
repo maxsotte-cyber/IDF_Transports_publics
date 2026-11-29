@@ -2294,3 +2294,31 @@ ts,source,controle,valeur,statut,detail
 2026-11-28 23:58:25,Affluence,Stations rattachées à une ligne (%),61.02,attention,les stations non rattachées ne comptent dans aucune ligne
 2026-11-28 23:58:25,Affluence,Jours de validations dans le modèle,91.0,ok,
 2026-11-28 23:58:25,Affluence,Ancienneté des validations (jours),151.0,ok,IDFM publie avec environ un semestre de décalage
+2026-11-29 04:39:45,Horaires,Collecte réussie,100.0,ok,
+2026-11-29 04:39:45,Horaires,Couverture métro,25.0,info,"lignes sans donnée : 1, 11, 12, 13, 2, 3, 3B, 4, 5, 6, 7B, 8"
+2026-11-29 04:39:45,Horaires,Couverture RER,100.0,info,toutes les lignes ont des données
+2026-11-29 04:39:45,Horaires,Couverture tram,26.67,info,"lignes sans donnée : T1, T10, T13, T2, T3a, T3b, T5, T6, T7, T8, T9"
+2026-11-29 04:39:45,Horaires,Couverture Transilien/train,31.82,info,"lignes sans donnée : CDG VAL, K, ORLYVAL, TER, TER, TER, TER, TER, TER, TER, TER, TER, TER, TER, U"
+2026-11-29 04:39:45,Horaires,Retard calculable (RER),100.0,ok,"part des courses publiant l'heure prévue ET l'heure estimée ; en dessous, le retard moyen repose sur peu de courses"
+2026-11-29 04:39:45,Horaires,Retard calculable (Transilien/train),100.0,ok,"part des courses publiant l'heure prévue ET l'heure estimée ; en dessous, le retard moyen repose sur peu de courses"
+2026-11-29 04:39:45,Horaires,Retard calculable (tram),100.0,ok,"part des courses publiant l'heure prévue ET l'heure estimée ; en dessous, le retard moyen repose sur peu de courses"
+2026-11-29 04:39:45,Horaires,Retard calculable (bus),71.39,ok,"part des courses publiant l'heure prévue ET l'heure estimée ; en dessous, le retard moyen repose sur peu de courses"
+2026-11-29 04:39:45,Horaires,Retard calculable (métro),0.0,info,"part des courses publiant l'heure prévue ET l'heure estimée ; en dessous, le retard moyen repose sur peu de courses"
+2026-11-29 04:39:45,Horaires,Courses en double,0.0,ok,0 doublons écartés sur 1979 courses reçues
+2026-11-29 04:39:45,Horaires,Courses non mises à jour depuis 30 min,52.0,alerte,horodatage d'enregistrement ancien : le temps réel de ces courses est peut-être figé
+2026-11-29 04:39:45,Horaires,Retards aberrants écartés,2.0,ok,"écarts prévu/estimé de plus de 3 h, exclus des moyennes"
+2026-11-29 04:39:45,Horaires,Lignes absentes du référentiel,0.0,ok,
+2026-11-29 04:39:45,Perturbations,Collecte réussie,100.0,ok,
+2026-11-29 04:39:45,Perturbations,Perturbations sans ligne rattachée,1.0,ok,elles apparaissent dans la liste mais ne colorent aucune ligne
+2026-11-29 04:39:45,Perturbations,Perturbations sans titre,0.0,ok,
+2026-11-29 04:39:45,Vélib',Collecte réussie,100.0,ok,
+2026-11-29 04:39:45,Vélib',Âge du flux (min),1.0,ok,
+2026-11-29 04:39:45,Vélib',Stations figées depuis plus de 2 h,0.52,ok,8 stations en service n'ont rien remonté depuis 2 h (borne déconnectée ?)
+2026-11-29 04:39:45,Vélib',Vélos + places > capacité,15.0,ok,l'indicateur « indisponibles » vaut alors 0 pour ces stations
+2026-11-29 04:39:45,Vélib',Stations sans position,0.0,ok,
+2026-11-29 04:39:45,Vélib',Stations sans état (info seule),0.0,ok,
+2026-11-29 04:39:45,Vélib',Total par type ≠ total vélos,0.0,ok,
+2026-11-29 04:39:45,Affluence,Stations localisées (%),63.64,alerte,
+2026-11-29 04:39:45,Affluence,Stations rattachées à une ligne (%),61.02,attention,les stations non rattachées ne comptent dans aucune ligne
+2026-11-29 04:39:45,Affluence,Jours de validations dans le modèle,91.0,ok,
+2026-11-29 04:39:45,Affluence,Ancienneté des validations (jours),152.0,ok,IDFM publie avec environ un semestre de décalage
