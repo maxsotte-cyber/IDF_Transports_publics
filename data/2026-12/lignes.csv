@@ -88,3 +88,17 @@ ts,type_jour,heure,id_ligne,ligne,famille,exploitant,rames,courses,supprimees,re
 2026-12-01 20:59:07,semaine,20,C01774,T7,tram,RATP,10,16,0,,,,9.6,,normal,0,234,24,23,,0
 2026-12-01 20:59:07,semaine,20,C01795,T8,tram,RATP,15,31,0,,,,12.73,,normal,0,,,,,0
 2026-12-01 20:59:07,semaine,20,C02317,T9,tram,Keolis Grand Paris Seine Orly,9,32,13,30.78,26.17,55.6,2.6,,normal,0,15,10,2,,0
+2026-12-02 17:02:50,semaine,17,C01383,13,metro,RATP,,,,,,,,,perturbé,1,27149,95,,,
+2026-12-02 17:02:50,semaine,17,C01372,2,metro,RATP,,,,,,,,,perturbé,1,18231,100,,,
+2026-12-02 17:02:50,semaine,17,C01374,4,metro,RATP,,,,,,,,,interrompu,1,28007,100,,,
+2026-12-02 17:02:50,semaine,17,C01378,8,metro,RATP,,,,,,,,,interrompu,1,17208,96,,,
+2026-12-02 17:02:50,semaine,17,C01742,A,rer,SNCF,,,,,,,,,perturbé,1,28846,81,,,
+2026-12-02 17:02:50,semaine,17,C01727,C,rer,SNCF,,,,,,,,,perturbé,2,20278,82,,,
+2026-12-02 17:02:50,semaine,17,C01729,E,rer,SNCF,,,,,,,,,perturbé,1,22961,100,,,
+2026-12-02 17:02:50,semaine,17,C01739,J,train,SNCF,,,,,,,,,perturbé,1,9182,54,,,
+2026-12-02 17:02:50,semaine,17,C01738,K,train,SNCF,,,,,,,,,perturbé,1,2602,92,,,
+2026-12-02 17:02:50,semaine,17,C01731,R,train,SNCF,,,,,,,,,perturbé,2,3527,93,,,
+2026-12-02 17:02:50,semaine,17,C01741,U,train,SNCF,,,,,,,,,perturbé,1,5975,96,,,
+2026-12-02 17:02:50,semaine,17,C02529,T12,tram,RATP Cap Arc Sud et Ouest,,,,,,,,,perturbé,3,280,41,,,
+2026-12-02 17:02:50,semaine,17,C02344,T13,tram,RATP Cap Arc Sud et Ouest,,,,,,,,,perturbé,1,94,31,,,
+2026-12-02 17:02:50,semaine,17,C01843,T4,tram,STRETTO,,,,,,,,,info,1,,,,,
