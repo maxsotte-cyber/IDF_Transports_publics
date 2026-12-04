@@ -98,3 +98,24 @@ ts,source,controle,valeur,statut,detail
 2026-12-03 19:06:06,Affluence,Stations rattachées à une ligne (%),61.02,attention,les stations non rattachées ne comptent dans aucune ligne
 2026-12-03 19:06:06,Affluence,Jours de validations dans le modèle,91.0,ok,
 2026-12-03 19:06:06,Affluence,Ancienneté des validations (jours),156.0,ok,IDFM publie avec environ un semestre de décalage
+2026-12-04 10:39:08,Horaires,Collecte réussie,100.0,ok,
+2026-12-04 10:39:08,Horaires,Couverture métro,0.0,alerte,"lignes sans donnée : 1, 10, 11, 12, 13, 14, 2, 3, 3B, 4, 5, 6, 7, 7B, 8, 9"
+2026-12-04 10:39:08,Horaires,Couverture RER,0.0,alerte,"lignes sans donnée : A, B, C, D, E"
+2026-12-04 10:39:08,Horaires,Couverture tram,0.0,alerte,"lignes sans donnée : T1, T10, T11, T12, T13, T14, T2, T3a, T3b, T4, T5, T6, T7, T8, T9"
+2026-12-04 10:39:08,Horaires,Couverture Transilien/train,0.0,alerte,"lignes sans donnée : CDG VAL, H, J, K, L, N, ORLYVAL, P, R, TER, TER, TER, TER, TER, TER, TER, TER, TER, TER, TER …"
+2026-12-04 10:39:08,Horaires,Lignes absentes du référentiel,0.0,ok,
+2026-12-04 10:39:08,Horaires,Lignes de métro sans rame en journée,0.0,ok,
+2026-12-04 10:39:08,Perturbations,Collecte réussie,100.0,ok,
+2026-12-04 10:39:08,Perturbations,Perturbations sans ligne rattachée,1.0,ok,elles apparaissent dans la liste mais ne colorent aucune ligne
+2026-12-04 10:39:08,Perturbations,Perturbations sans titre,0.0,ok,
+2026-12-04 10:39:08,Vélib',Collecte réussie,100.0,ok,
+2026-12-04 10:39:08,Vélib',Âge du flux (min),0.5,ok,
+2026-12-04 10:39:08,Vélib',Stations figées depuis plus de 2 h,0.13,ok,2 stations en service n'ont rien remonté depuis 2 h (borne déconnectée ?)
+2026-12-04 10:39:08,Vélib',Vélos + places > capacité,14.0,ok,l'indicateur « indisponibles » vaut alors 0 pour ces stations
+2026-12-04 10:39:08,Vélib',Stations sans position,0.0,ok,
+2026-12-04 10:39:08,Vélib',Stations sans état (info seule),0.0,ok,
+2026-12-04 10:39:08,Vélib',Total par type ≠ total vélos,0.0,ok,
+2026-12-04 10:39:08,Affluence,Stations localisées (%),63.5,alerte,
+2026-12-04 10:39:08,Affluence,Stations rattachées à une ligne (%),61.02,attention,les stations non rattachées ne comptent dans aucune ligne
+2026-12-04 10:39:08,Affluence,Jours de validations dans le modèle,91.0,ok,
+2026-12-04 10:39:08,Affluence,Ancienneté des validations (jours),157.0,ok,IDFM publie avec environ un semestre de décalage
